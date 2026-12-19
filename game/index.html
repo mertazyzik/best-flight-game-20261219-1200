@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyledger Archipelago — 144 Ring Courses over 12 Islands, 9 Aircraft, 4 Flight Modes</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✈️</text></svg>">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="hud" class="hidden">
+  <div id="compass"></div>
+  <div id="objective"></div>
+  <div id="instruments">
+    <div class="inst"><span class="lab">ALT</span><span id="h-alt">0</span><span class="unit">ft</span></div>
+    <div class="inst"><span class="lab">SPD</span><span id="h-spd">0</span><span class="unit">kt</span></div>
+    <div class="inst"><span class="lab">HDG</span><span id="h-hdg">000</span><span class="unit">°</span></div>
+    <div class="inst"><span class="lab">VSI</span><span id="h-vsi">0</span><span class="unit">ft/m</span></div>
+    <div class="inst"><span class="lab">THR</span><span id="h-thr">0</span><span class="unit">%</span></div>
+    <div class="inst"><span class="lab">WIND</span><span id="h-wind">0</span><span class="unit">kt</span></div>
+  </div>
+  <div id="thrbar"><div id="thrfill"></div></div>
+  <canvas id="minimap" width="168" height="168"></canvas>
+  <div id="msg"></div>
+  <div id="stall" class="hidden">⚠ STALL — nose down, add power</div>
+  <div id="keys-hint">W/S throttle · ↑↓ pitch · ←→/A D roll · Q/E rudder · C camera · P pause · M mute</div>
+</div>
+<div id="screen"></div>
+<script src="src/data.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/render.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
